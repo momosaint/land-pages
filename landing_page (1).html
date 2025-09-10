@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900">
+  <!-- Navbar -->
+  <header class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold text-indigo-600">Ma Startup</h1>
+      <nav class="hidden md:flex space-x-6">
+        <a href="#features" class="hover:text-indigo-600">Fonctionnalités</a>
+        <a href="#pricing" class="hover:text-indigo-600">Tarifs</a>
+        <a href="#contact" class="hover:text-indigo-600">Contact</a>
+      </nav>
+      <a href="#signup" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700">S'inscrire</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="text-center py-20 bg-gradient-to-r from-indigo-500 to-purple-600 text-white">
+    <h2 class="text-4xl md:text-6xl font-bold mb-4">Lance ton projet avec style 🚀</h2>
+    <p class="text-lg md:text-xl mb-6">Une landing page moderne, responsive et prête à convertir tes visiteurs.</p>
+    <a href="#signup" class="bg-white text-indigo-600 px-6 py-3 rounded-lg font-semibold shadow-md hover:bg-gray-100">Commencer maintenant</a>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="py-16 max-w-6xl mx-auto px-4">
+    <h3 class="text-3xl font-bold text-center mb-12">Pourquoi nous choisir ?</h3>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+        <h4 class="text-xl font-semibold mb-2">⚡ Rapide</h4>
+        <p>Un design optimisé qui charge en un éclair sur mobile comme sur desktop.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+        <h4 class="text-xl font-semibold mb-2">🎨 Moderne</h4>
+        <p>Un look épuré et responsive grâce à Tailwind CSS et un design pensé UX.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+        <h4 class="text-xl font-semibold mb-2">🚀 Efficace</h4>
+        <p>Optimisé pour transformer tes visiteurs en clients avec un CTA clair.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="py-16 bg-gray-100">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <h3 class="text-3xl font-bold mb-12">Nos offres</h3>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white p-8 rounded-2xl shadow hover:shadow-lg">
+          <h4 class="text-2xl font-semibold mb-4">Starter</h4>
+          <p class="text-4xl font-bold mb-4">Gratuit</p>
+          <ul class="mb-6 space-y-2">
+            <li>✔ 1 projet</li>
+            <li>✔ Support basique</li>
+          </ul>
+          <a href="#signup" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700">Choisir</a>
+        </div>
+        <div class="bg-white p-8 rounded-2xl shadow-lg border-2 border-indigo-600">
+          <h4 class="text-2xl font-semibold mb-4">Pro</h4>
+          <p class="text-4xl font-bold mb-4">29€/mois</p>
+          <ul class="mb-6 space-y-2">
+            <li>✔ 5 projets</li>
+            <li>✔ Support prioritaire</li>
+            <li>✔ Analytics</li>
+          </ul>
+          <a href="#signup" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700">Choisir</a>
+        </div>
+        <div class="bg-white p-8 rounded-2xl shadow hover:shadow-lg">
+          <h4 class="text-2xl font-semibold mb-4">Entreprise</h4>
+          <p class="text-4xl font-bold mb-4">Sur mesure</p>
+          <ul class="mb-6 space-y-2">
+            <li>✔ Illimité</li>
+            <li>✔ Support dédié</li>
+            <li>✔ Formation incluse</li>
+          </ul>
+          <a href="#contact" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700">Contactez-nous</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-16 max-w-4xl mx-auto px-4 text-center">
+    <h3 class="text-3xl font-bold mb-6">Reste en contact</h3>
+    <p class="mb-6">Tu veux en savoir plus ? Laisse-nous ton email et on t’écrit vite ✉️</p>
+    <form class="flex flex-col md:flex-row gap-4 justify-center">
+      <input type="email" placeholder="Ton email" class="w-full md:w-2/3 px-4 py-3 rounded-lg border focus:outline-none focus:ring-2 focus:ring-indigo-500">
+      <button type="submit" class="bg-indigo-600 text-white px-6 py-3 rounded-lg hover:bg-indigo-700">Envoyer</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-6 text-center">
+    <p>© 2025 Ma Startup. Tous droits réservés.</p>
+  </footer>
+</body>
+</html>
